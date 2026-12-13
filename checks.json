@@ -1,0 +1,19 @@
+{
+  "answer.csv": {
+    "rows": 31038,
+    "short": 1,
+    "bytes": 4152862,
+    "invalid": 0,
+    "incomplete": 0,
+    "sha256": "805064769db32d1cabd69973e9bcd6b6360238fdbbc80da23a2ab62fb81465f9"
+  },
+  "answer_extra.csv": {
+    "rows": 539098,
+    "short": 13,
+    "bytes": 72125233,
+    "invalid": 0,
+    "incomplete": 0,
+    "sha256": "d8f903bb56b759fba6908c8f74232e7c1c558b951513ba6ae190f40a874b0ea0"
+  },
+  "different": 0
+}

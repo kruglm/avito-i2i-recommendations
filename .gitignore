@@ -1,0 +1,9 @@
+public_dataset/
+.cache/
+__pycache__/
+*.log
+*.so
+.venv/
+trained.cbm
+rerun/
+retrained/

@@ -1,0 +1,38 @@
+{
+  "T-3": {
+    "queries": 8351,
+    "ndcg10": 0.17444605,
+    "recall10": 0.2503242,
+    "recall100": 0.44200052,
+    "initial_ndcg10": 0.14738462,
+    "initial_recall100": 0.41490022,
+    "pool_recall": 0.47476645
+  },
+  "T-2": {
+    "queries": 8965,
+    "ndcg10": 0.17551953,
+    "recall10": 0.24822562,
+    "recall100": 0.42408884,
+    "initial_ndcg10": 0.14740065,
+    "initial_recall100": 0.39795101,
+    "pool_recall": 0.45419799
+  },
+  "T-1": {
+    "queries": 9706,
+    "ndcg10": 0.1690535,
+    "recall10": 0.23779545,
+    "recall100": 0.41571992,
+    "initial_ndcg10": 0.14338256,
+    "initial_recall100": 0.38553937,
+    "pool_recall": 0.44430644
+  },
+  "all": {
+    "queries": 27022,
+    "ndcg10": 0.17286525,
+    "recall10": 0.24512777,
+    "recall100": 0.42661832,
+    "initial_ndcg10": 0.14595244,
+    "initial_recall100": 0.39873095,
+    "pool_recall": 0.45700163
+  }
+}
